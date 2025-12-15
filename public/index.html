@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Todas do Artista</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Todas do Artista</h1>
+
+    <button id="loginSpotify">Entrar com Spotify</button>
+
+    <div id="artistSection" style="display:none;">
+        <input type="text" id="artistInput" placeholder="Digite o nome do artista">
+        <button id="searchArtist">Buscar artista</button>
+
+        <div id="artistPreview" style="display:none;">
+            <img id="artistImage" src="" alt="Foto do artista" width="150">
+            <h2 id="artistName"></h2>
+            <p id="artistFollowers"></p>
+            <button id="selectArtist">Usar este artista</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
